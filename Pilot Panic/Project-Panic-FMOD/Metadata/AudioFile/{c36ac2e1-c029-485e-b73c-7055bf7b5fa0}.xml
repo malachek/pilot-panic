@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{c36ac2e1-c029-485e-b73c-7055bf7b5fa0}">
+		<property name="assetPath">
+			<value>Alarm-Disconnect.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>0.44537500000000002</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{248db091-9344-4f1f-91c9-5e935ab08282}</destination>
+		</relationship>
+	</object>
+</objects>

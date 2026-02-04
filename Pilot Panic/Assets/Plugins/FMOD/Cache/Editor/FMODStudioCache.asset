@@ -19,7 +19,7 @@ MonoBehaviour:
     Data3: -2120000375
     Data4: -1573031760
   Banks:
-  - {fileID: -6852322401466837982}
+  - {fileID: 5909687788323119753}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -27,7 +27,7 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &-6852322401466837982
+--- !u!114 &-7790067605578449407
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -37,17 +37,17 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/Master.bank
+  m_Name: bank:/Master.strings.bank
   m_EditorClassIdentifier: 
-  Path: ../../../../Desktop/Project-Panic-Final/Build/Desktop/Master.bank
-  Name: Master
-  StudioPath: bank:/Master
-  lastModified: 638539658040149879
+  Path: Project-Panic-FMOD/Build/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639057969305994798
   FileSizes:
   - Name: Desktop
-    Value: 54592
+    Value: 1168
   Exists: 1
---- !u!114 &-2627677336110639592
+--- !u!114 &-4942465740059612086
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -57,16 +57,43 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/Passengers.bank
+  m_Name: bank:/Player.bank
   m_EditorClassIdentifier: 
-  Path: ../../../../Desktop/Project-Panic-Final/Build/Desktop/Passengers.bank
-  Name: Passengers
-  StudioPath: bank:/Passengers
-  lastModified: 638539187287539427
+  Path: Project-Panic-FMOD/Build/Desktop/Player.bank
+  Name: Player
+  StudioPath: bank:/Player
+  lastModified: 639057969305916015
   FileSizes:
   - Name: Desktop
-    Value: 51968
+    Value: 22816
   Exists: 1
+--- !u!114 &-2624177589334389820
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/GAME-Music
+  m_EditorClassIdentifier: 
+  Path: event:/GAME-Music
+  Guid:
+    Data1: -686574177
+    Data2: 1160988327
+    Data3: 648847
+    Data4: -1627580548
+  Banks:
+  - {fileID: 5909687788323119753}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-2357183824023045823
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -86,7 +113,7 @@ MonoBehaviour:
     Data3: -1030361193
     Data4: -1361072663
   Banks:
-  - {fileID: -724230815562649198}
+  - {fileID: -4942465740059612086}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -94,26 +121,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &-724230815562649198
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/Player.bank
-  m_EditorClassIdentifier: 
-  Path: ../../../../Desktop/Project-Panic-Final/Build/Desktop/Player.bank
-  Name: Player
-  StudioPath: bank:/Player
-  lastModified: 638539632274498606
-  FileSizes:
-  - Name: Desktop
-    Value: 22816
-  Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -127,10 +134,10 @@ MonoBehaviour:
   m_Name: FMODStudioCache
   m_EditorClassIdentifier: 
   EditorBanks:
-  - {fileID: 5317224571158594767}
-  - {fileID: -6852322401466837982}
-  - {fileID: -2627677336110639592}
-  - {fileID: -724230815562649198}
+  - {fileID: -7790067605578449407}
+  - {fileID: 5909687788323119753}
+  - {fileID: 869391119076334773}
+  - {fileID: -4942465740059612086}
   EditorEvents:
   - {fileID: -2357183824023045823}
   - {fileID: 3706869565779208710}
@@ -139,13 +146,34 @@ MonoBehaviour:
   - {fileID: -7937555996383496140}
   - {fileID: 3770923031238948993}
   - {fileID: 8767980665567218696}
+  - {fileID: -2624177589334389820}
   EditorParameters: []
   MasterBanks:
-  - {fileID: -6852322401466837982}
+  - {fileID: 5909687788323119753}
   StringsBanks:
-  - {fileID: 5317224571158594767}
-  cacheTime: 638539658040185006
+  - {fileID: -7790067605578449407}
+  cacheTime: 639057969306470039
   cacheVersion: 131618
+--- !u!114 &869391119076334773
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Passengers.bank
+  m_EditorClassIdentifier: 
+  Path: Project-Panic-FMOD/Build/Desktop/Passengers.bank
+  Name: Passengers
+  StudioPath: bank:/Passengers
+  lastModified: 639057969305971225
+  FileSizes:
+  - Name: Desktop
+    Value: 51968
+  Exists: 1
 --- !u!114 &3706869565779208710
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -165,7 +193,7 @@ MonoBehaviour:
     Data3: 887223943
     Data4: 929803754
   Banks:
-  - {fileID: -6852322401466837982}
+  - {fileID: 5909687788323119753}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -192,7 +220,7 @@ MonoBehaviour:
     Data3: 1990566795
     Data4: -83841689
   Banks:
-  - {fileID: -724230815562649198}
+  - {fileID: -4942465740059612086}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -219,7 +247,7 @@ MonoBehaviour:
     Data3: -95608151
     Data4: -432521458
   Banks:
-  - {fileID: -2627677336110639592}
+  - {fileID: 869391119076334773}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -246,7 +274,7 @@ MonoBehaviour:
     Data3: -1730948216
     Data4: 440098529
   Banks:
-  - {fileID: -6852322401466837982}
+  - {fileID: 5909687788323119753}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
@@ -254,7 +282,7 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &5317224571158594767
+--- !u!114 &5909687788323119753
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -264,15 +292,15 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
-  m_Name: bank:/Master.strings.bank
+  m_Name: bank:/Master.bank
   m_EditorClassIdentifier: 
-  Path: ../../../../Desktop/Project-Panic-Final/Build/Desktop/Master.strings.bank
-  Name: Master.strings
-  StudioPath: bank:/Master.strings
-  lastModified: 638539658040185006
+  Path: Project-Panic-FMOD/Build/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639057969306470039
   FileSizes:
   - Name: Desktop
-    Value: 1130
+    Value: 5638144
   Exists: 1
 --- !u!114 &8767980665567218696
 MonoBehaviour:
@@ -293,7 +321,7 @@ MonoBehaviour:
     Data3: 277153441
     Data4: -1299830469
   Banks:
-  - {fileID: -6852322401466837982}
+  - {fileID: 5909687788323119753}
   IsStream: 0
   Is3D: 0
   IsOneShot: 1

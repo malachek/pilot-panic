@@ -599,8 +599,8 @@ MonoBehaviour:
   switchSettingsMigration: 1
   HasSourceProject: 1
   HasPlatforms: 1
-  sourceProjectPath: ../../../../Desktop/Project-Panic-Final/Project-Panic-Final.fspro
-  sourceBankPath: ../../../../Desktop/Project-Panic-Final/Build
+  sourceProjectPath: Project-Panic-FMOD/Project-Panic-Final.fspro
+  sourceBankPath: Project-Panic-FMOD/Build
   sourceBankPathUnformatted: 
   BankRefreshCooldown: 5
   ShowBankRefreshWindow: 1

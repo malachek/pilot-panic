@@ -4,7 +4,7 @@ using UnityEngine;
 using FMODUnity;
 
 
-public class AudioManager : MonoBehaviour
+public class AudioManager2 : MonoBehaviour
 {
     [SerializeField] EventReference FootstepEvent;
     [SerializeField] float rate;
@@ -50,13 +50,7 @@ public class AudioManager : MonoBehaviour
 
        }
 
-        // if(DrakeBehavior.IsAssignedTask)
-        // {
-          
-        //         Debug.Log("Assign Task is RUNNING");
-        //         FMODUnity.RuntimeManager.PlayOneShot("event:/Male Task", GetComponent<Transform>().position);
-       
-        // }
+        
 
     }
 }

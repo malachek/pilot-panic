@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{035856a4-407f-4ce2-ad78-8dc2f6eae879}">
+		<property name="assetPath">
+			<value>GRUNT-03.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.7170624999999999</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{248db091-9344-4f1f-91c9-5e935ab08282}</destination>
+		</relationship>
+	</object>
+</objects>
