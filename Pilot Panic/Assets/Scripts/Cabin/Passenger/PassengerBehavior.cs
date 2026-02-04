@@ -128,7 +128,8 @@ public class PassengerBehavior : InteractableBehavior
 
         //taskIconManager.AssignedTask(task, m_TaskPatienceTimer);
 
-        FMODUnity.RuntimeManager.PlayOneShot("event:/Grunts", GetComponent<Transform>().position);
+        AudioManager.instance.PlayOneShot(FMODEvents.instance.Grunts, this.transform.position);
+        //FMODUnity.RuntimeManager.PlayOneShot("event:/Grunts", GetComponent<Transform>().position);
 
         if (IsInRange) InRange(true);
        
@@ -142,7 +143,8 @@ public class PassengerBehavior : InteractableBehavior
         Debug.Log($"{gameObject.name} accepted task: {MyTask.name} - {MyTask.description}");
 
         //taskIconManager.AcceptedTask(m_TaskPatienceTimer);
-         FMODUnity.RuntimeManager.PlayOneShot("event:/TaskDONE", GetComponent<Transform>().position);
+        //FMODUnity.RuntimeManager.PlayOneShot("event:/TaskDONE", GetComponent<Transform>().position);
+        AudioManager.instance.PlayOneShot(FMODEvents.instance.TaskDone, this.transform.position);
         if (IsInRange) InRange(true);
     }
 

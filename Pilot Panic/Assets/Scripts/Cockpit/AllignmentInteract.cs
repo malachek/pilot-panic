@@ -45,13 +45,15 @@ public class PlaneHandle : InteractableBehavior
             case <= 0.01f:
                 AllignmentText.text = Allignment.ToString($"Uh oh...");
                 SceneManager.LoadScene("CrashLose");
-                FMODUnity.RuntimeManager.PlayOneShot("event:/GameOver");
+                // FMODUnity.RuntimeManager.PlayOneShot("event:/GameOver");
+                AudioManager.instance.PlayOneShot(FMODEvents.instance.GameLose, this.transform.position);
                 break;
 
             case <= 10f:
                 AllignmentText.text = Allignment.ToString($"AUTOPILOT: [OFF] T-{Allignment:0}");
                 CinemachineShake.Instance.ShakeCamera(.5f);
-                FMODUnity.RuntimeManager.PlayOneShot("event:/Alarm-Disconnect");
+                //FMODUnity.RuntimeManager.PlayOneShot("event:/Alarm-Disconnect");
+                AudioManager.instance.PlayOneShot(FMODEvents.instance.ALARM, this.transform.position);
                 break;
 
             case <= 15f:

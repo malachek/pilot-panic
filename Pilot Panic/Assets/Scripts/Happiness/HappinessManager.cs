@@ -89,6 +89,7 @@ public class HappinessManager : MonoBehaviour
     {
         SceneManager.LoadScene("SadLose");
         FMODUnity.RuntimeManager.PlayOneShot("event:/GAMEOVER");
+        
         _instance.Awake();
     }
     

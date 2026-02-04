@@ -34,7 +34,9 @@ public class DestinationFlight : MonoBehaviour
         if (FlightLength >= 99.91f)
         {
             SceneManager.LoadScene("Win");
-            FMODUnity.RuntimeManager.PlayOneShot("event:/GAME Win");
+            //FMODUnity.RuntimeManager.PlayOneShot("event:/GAME Win");
+
+            AudioManager.instance.PlayOneShot(FMODEvents.instance.GameWin, this.transform.position);
             // HappinessManager.OnGameWin();
             return;
         }

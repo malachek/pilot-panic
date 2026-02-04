@@ -16,7 +16,8 @@ public class PickupSpawner : InteractableBehavior
     {
         var spawned = Instantiate(SpawnablePrefab, player.transform);
         spawned.transform.SetParent(player.transform);
-        FMODUnity.RuntimeManager.PlayOneShot("event:/Chip Bag");
+        // FMODUnity.RuntimeManager.PlayOneShot("event:/Chip Bag");
+        AudioManager.instance.PlayOneShot(FMODEvents.instance.ChipBag, this.transform.position);
         return spawned.GetComponentInChildren<PickupableBehavior>();
     }
 }
