@@ -3308,6 +3308,7 @@ Transform:
   - {fileID: 109519154}
   - {fileID: 197659126}
   - {fileID: 1866227803}
+  - {fileID: 1757005238}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &369541490
@@ -10355,6 +10356,51 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1596503133}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1757005236
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1757005238}
+  - component: {fileID: 1757005237}
+  m_Layer: 0
+  m_Name: FMOD Event Listener
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1757005237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1757005236}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 369541487}
+--- !u!4 &1757005238
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1757005236}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -11.52, y: 1.66, z: 2}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 369541489}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1763212310
 GameObject:
   m_ObjectHideFlags: 0
@@ -10704,7 +10750,7 @@ GameObject:
   - component: {fileID: 1795255948}
   - component: {fileID: 1795255950}
   m_Layer: 3
-  m_Name: Passenger - F Stupidass Bitch
+  m_Name: Passenger - F EvilGirl
   m_TagString: Passenger
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11128,6 +11174,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1840818944}
   - component: {fileID: 1840818945}
+  - component: {fileID: 1840818946}
   m_Layer: 0
   m_Name: Audio Manager
   m_TagString: Untagged
@@ -11172,6 +11219,22 @@ MonoBehaviour:
   rate: 0.15
   Player: {fileID: 369541487}
   PlayerMovement: {fileID: 369541488}
+--- !u!114 &1840818946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1840818943}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0b58eab16d4cd74a96f0438efd563d8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  masterVolume: 1
+  musicVolume: 1
+  ambianceVolume: 1
+  SFXVolume: 1
 --- !u!1 &1864607182
 GameObject:
   m_ObjectHideFlags: 0

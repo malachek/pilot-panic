@@ -100,6 +100,7 @@
 	</object>
 	<object class="MixerBusPanner" id="{72324217-e499-4f64-bd96-d590af532de0}" />
 	<object class="SingleSound" id="{646c7084-3ee4-4fc9-b86f-e5885c85405e}">
+		<property name="name" />
 		<property name="volume">
 			<value>-20.5</value>
 		</property>

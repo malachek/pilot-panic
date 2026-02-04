@@ -46,15 +46,16 @@ public class AudioManager : MonoBehaviour
        InitializeAmbience(FMODEvents.instance.backgroundMusic);
    }
 
-    
-    // private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
-    //     {
-    //         if (scene.name == "BUILD_1") 
-    //             {
-    //                 InitializeAmbience(FMODEvents.instance.backgroundAmbiance);    
-    //             }
-    //     }
-    
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (scene.name == "Prototype")
+        {
+            InitializeAmbience(FMODEvents.instance.backgroundMusic);
+            Debug.Log("Trying to start BG MUSIC");
+        }
+    }
+
 
     private void Awake()
     {

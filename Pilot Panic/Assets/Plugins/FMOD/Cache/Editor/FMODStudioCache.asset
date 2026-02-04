@@ -21,7 +21,7 @@ MonoBehaviour:
   Banks:
   - {fileID: 5909687788323119753}
   IsStream: 0
-  Is3D: 0
+  Is3D: 1
   IsOneShot: 1
   Parameters: []
   MinDistance: 1
@@ -42,7 +42,7 @@ MonoBehaviour:
   Path: Project-Panic-FMOD/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639057969305994798
+  lastModified: 639058053875808945
   FileSizes:
   - Name: Desktop
     Value: 1168
@@ -62,7 +62,7 @@ MonoBehaviour:
   Path: Project-Panic-FMOD/Build/Desktop/Player.bank
   Name: Player
   StudioPath: bank:/Player
-  lastModified: 639057969305916015
+  lastModified: 639058052625967552
   FileSizes:
   - Name: Desktop
     Value: 22816
@@ -152,7 +152,7 @@ MonoBehaviour:
   - {fileID: 5909687788323119753}
   StringsBanks:
   - {fileID: -7790067605578449407}
-  cacheTime: 639057969306470039
+  cacheTime: 639058055857791665
   cacheVersion: 131618
 --- !u!114 &869391119076334773
 MonoBehaviour:
@@ -169,7 +169,7 @@ MonoBehaviour:
   Path: Project-Panic-FMOD/Build/Desktop/Passengers.bank
   Name: Passengers
   StudioPath: bank:/Passengers
-  lastModified: 639057969305971225
+  lastModified: 639058055857791665
   FileSizes:
   - Name: Desktop
     Value: 51968
@@ -297,10 +297,10 @@ MonoBehaviour:
   Path: Project-Panic-FMOD/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639057969306470039
+  lastModified: 639058053875773317
   FileSizes:
   - Name: Desktop
-    Value: 5638144
+    Value: 5638400
   Exists: 1
 --- !u!114 &8767980665567218696
 MonoBehaviour:
