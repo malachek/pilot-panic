@@ -35,7 +35,7 @@ public class AudioManager : MonoBehaviour
 
     private List<StudioEventEmitter> eventEmitters;
 
-    private EventInstance ambianceEventInstance;
+    private EventInstance MusicEventInstance;
     public static AudioManager instance {get; private set;}
 
 
@@ -43,7 +43,7 @@ public class AudioManager : MonoBehaviour
    
    private void Start()
    {
-       InitializeAmbience(FMODEvents.instance.backgroundAmbiance);
+       InitializeAmbience(FMODEvents.instance.backgroundMusic);
    }
 
     
@@ -83,10 +83,10 @@ public class AudioManager : MonoBehaviour
         }
     }
 
-    private void InitializeAmbience(EventReference ambianceEventReference )
+    private void InitializeAmbience(EventReference MusicEventReference )
     {
-        ambianceEventInstance = CreateInstance(ambianceEventReference);
-        ambianceEventInstance.start();
+        MusicEventInstance = CreateInstance(MusicEventReference);
+        MusicEventInstance.start();
     }
 
 
