@@ -6069,106 +6069,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1052475086
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1052475087}
-  - component: {fileID: 1052475088}
-  m_Layer: 0
-  m_Name: FMODEvents
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1052475087
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1052475086}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1840818944}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1052475088
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1052475086}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d8b731a7356354e42a9b1bf25d817982, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  <ChipBag>k__BackingField:
-    Guid:
-      Data1: -1026780971
-      Data2: 1298690212
-      Data3: 1990566795
-      Data4: -83841689
-    Path: event:/Chip Bag
-  <GameMusic>k__BackingField:
-    Guid:
-      Data1: -686574177
-      Data2: 1160988327
-      Data3: 648847
-      Data4: -1627580548
-    Path: event:/GAME-Music
-  <Grunts>k__BackingField:
-    Guid:
-      Data1: 328486487
-      Data2: 1273450637
-      Data3: -95608151
-      Data4: -432521458
-    Path: event:/Grunts
-  <TaskDone>k__BackingField:
-    Guid:
-      Data1: -764467424
-      Data2: 1341302930
-      Data3: 887223943
-      Data4: 929803754
-    Path: event:/TaskDONE
-  <GameWin>k__BackingField:
-    Guid:
-      Data1: 2120095969
-      Data2: 1261891223
-      Data3: 277153441
-      Data4: -1299830469
-    Path: event:/GAME Win
-  <GameLose>k__BackingField:
-    Guid:
-      Data1: -1388712896
-      Data2: 1172184241
-      Data3: -1730948216
-      Data4: 440098529
-    Path: event:/GAMEOVER
-  <ALARM>k__BackingField:
-    Guid:
-      Data1: -1953043399
-      Data2: 1295386260
-      Data3: -2120000375
-      Data4: -1573031760
-    Path: event:/Alarm-Disconnect
-  <PlayerFootsteps>k__BackingField:
-    Guid:
-      Data1: 1468236183
-      Data2: 1182765454
-      Data3: -690717512
-      Data4: 446985740
-    Path: event:/PlayerFootsteps
 --- !u!1 &1068168039
 GameObject:
   m_ObjectHideFlags: 0
@@ -7978,7 +7878,7 @@ Transform:
   m_GameObject: {fileID: 1348877755}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 17.788044, y: 0.11165905, z: -100.09338}
+  m_LocalPosition: {x: 17.788048, y: 0.109948635, z: -100.09338}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -11273,7 +11173,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1840818944}
-  - component: {fileID: 1840818945}
   m_Layer: 0
   m_Name: Audio Manager
   m_TagString: Untagged
@@ -11293,22 +11192,9 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1052475087}
+  m_Children: []
   m_Father: {fileID: 1596503133}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1840818945
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1840818943}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c0b58eab16d4cd74a96f0438efd563d8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &1864607182
 GameObject:
   m_ObjectHideFlags: 0
