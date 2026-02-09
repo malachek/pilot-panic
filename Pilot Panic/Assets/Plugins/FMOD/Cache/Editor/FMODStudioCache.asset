@@ -42,10 +42,10 @@ MonoBehaviour:
   Path: Project-Panic-FMOD/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639058068197993091
+  lastModified: 639062390660522696
   FileSizes:
   - Name: Desktop
-    Value: 1168
+    Value: 1260
   Exists: 1
 --- !u!114 &-4942465740059612086
 MonoBehaviour:
@@ -67,6 +67,33 @@ MonoBehaviour:
   - Name: Desktop
     Value: 22816
   Exists: 1
+--- !u!114 &-4451751455696615666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/PlayerFootsteps
+  m_EditorClassIdentifier: 
+  Path: event:/PlayerFootsteps
+  Guid:
+    Data1: 1468236183
+    Data2: 1182765454
+    Data3: -690717512
+    Data4: 446985740
+  Banks:
+  - {fileID: 5909687788323119753}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 340
 --- !u!114 &-2624177589334389820
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -147,12 +174,14 @@ MonoBehaviour:
   - {fileID: 3770923031238948993}
   - {fileID: 8767980665567218696}
   - {fileID: -2624177589334389820}
+  - {fileID: 6020222152301185836}
+  - {fileID: -4451751455696615666}
   EditorParameters: []
   MasterBanks:
   - {fileID: 5909687788323119753}
   StringsBanks:
   - {fileID: -7790067605578449407}
-  cacheTime: 639058068197993091
+  cacheTime: 639062390660522696
   cacheVersion: 131618
 --- !u!114 &869391119076334773
 MonoBehaviour:
@@ -297,11 +326,38 @@ MonoBehaviour:
   Path: Project-Panic-FMOD/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639058068197967987
+  lastModified: 639062390660477335
   FileSizes:
   - Name: Desktop
-    Value: 5638144
+    Value: 5656608
   Exists: 1
+--- !u!114 &6020222152301185836
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/BackgroundMusic
+  m_EditorClassIdentifier: 
+  Path: event:/BackgroundMusic
+  Guid:
+    Data1: 1815265213
+    Data2: 1202719013
+    Data3: 1649817017
+    Data4: -1881064195
+  Banks:
+  - {fileID: 5909687788323119753}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 481906
 --- !u!114 &8767980665567218696
 MonoBehaviour:
   m_ObjectHideFlags: 0

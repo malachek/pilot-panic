@@ -9,8 +9,8 @@ public class FMODEvents : MonoBehaviour
     [field: Header("Chip Bag")]
     [field: SerializeField] public EventReference ChipBag {get; private set;}
 
-    [field: Header("backgroundMusic")]
-    [field: SerializeField] public EventReference backgroundMusic {get; private set;}
+    [field: Header("GameMusic")]
+    [field: SerializeField] public EventReference GameMusic { get; private set; }
 
     [field: Header("NPC Grunts")]
     [field: SerializeField] public EventReference Grunts { get; private set; }
@@ -26,6 +26,9 @@ public class FMODEvents : MonoBehaviour
 
     [field: Header("ALARM")]
     [field: SerializeField] public EventReference ALARM { get; private set; }
+
+    [field: Header("Player Footsteps")]
+    [field: SerializeField] public EventReference PlayerFootsteps { get; private set; }
 
 
 

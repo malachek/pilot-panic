@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using FMOD.Studio;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -16,6 +17,8 @@ public class PlayerMovement : MonoBehaviour
     
     public Vector2 m_InputVector;
     public Vector2 m_VelocityVector;
+
+    private EventInstance playerFootsteps;
 
     [SerializeField] InteractDetector m_InteractDetector;
     public PickupableBehavior myPickUp;
@@ -34,11 +37,13 @@ public class PlayerMovement : MonoBehaviour
         m_VelocityVector = new Vector2();
         m_IsInteracting = false;
         m_InteractingInteractable = null;
+       
     }
 
     private void Start()
     {
         Keys = FindObjectOfType<KeyAssigner>().UsedKeys;
+        playerFootsteps = AudioManager.instance.CreateInstance(FMODEvents.instance.PlayerFootsteps);
     }
 
     void Update()
@@ -52,10 +57,20 @@ public class PlayerMovement : MonoBehaviour
         {
             isWalking = true;
             HandleOverlap();
+
+            //audio footsteps start
+            PLAYBACK_STATE playbackState;
+            playerFootsteps.getPlaybackState(out playbackState);
+            if (playbackState.Equals(PLAYBACK_STATE.STOPPED))
+            {
+                playerFootsteps.start();
+            }
         }
         else
         {
             isWalking = false;
+
+            playerFootsteps.stop(STOP_MODE.ALLOWFADEOUT);
         }
 
         //DetermineKeyHeld();
